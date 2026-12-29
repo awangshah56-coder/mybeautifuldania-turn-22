@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#fff4f7">
+<title>Happy Birthday, Dania ♡</title>
+<style>
+:root{--pink:#e9a8bb;--deep:#a94f70;--ink:#694454;--cream:#fff9fb;--pale:#ffeaf0}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Georgia,'Times New Roman',serif;overflow-x:hidden}
+.nav{position:sticky;top:0;z-index:10;display:flex;justify-content:center;gap:clamp(12px,4vw,42px);padding:15px 10px;background:#fff9f0e8;backdrop-filter:blur(12px);border-bottom:1px solid #f3dce4}
+.nav a{color:var(--deep);text-decoration:none;font:11px Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase}
+section{padding:82px 22px;scroll-margin-top:45px}.wrap{max-width:980px;margin:auto}.center{text-align:center}
+.hero{min-height:92svh;display:grid;place-items:center;text-align:center;padding:75px 20px;position:relative;overflow:hidden;background:radial-gradient(circle at 15% 20%,#fff 0 5%,transparent 28%),linear-gradient(145deg,#fff8fa,#f9dce6 58%,#fff7f9)}
+.eyebrow{font:11px Arial,sans-serif;letter-spacing:.23em;text-transform:uppercase;color:#a96a80}.hero h1{font-size:clamp(52px,12vw,105px);font-weight:normal;line-height:.95;margin:18px 0;color:var(--deep)}.script{font-style:italic;color:#b96d87}.hero p{font-size:clamp(16px,3vw,21px);font-style:italic;max-width:520px;margin:18px auto 28px;line-height:1.6}
+.pill{display:inline-block;border:0;border-radius:40px;background:var(--deep);color:white;padding:14px 24px;cursor:pointer;text-decoration:none;box-shadow:0 8px 22px #a94f7030}.tiny{font:11px Arial,sans-serif;letter-spacing:.08em;color:#a77b8b;margin-top:18px}
+.heart{position:absolute;color:#d88aa4;opacity:.55;animation:float 7s ease-in-out infinite;font-size:24px}@keyframes float{50%{transform:translateY(-22px) rotate(10deg)}}
+.h1{top:18%;left:12%}.h2{right:12%;top:30%;animation-delay:1s}.h3{bottom:14%;left:18%;animation-delay:2s}.h4{bottom:20%;right:15%;animation-delay:3s}
+.section-title{font-size:clamp(34px,7vw,55px);font-weight:normal;color:var(--deep);margin:10px 0 14px}.sub{font-size:16px;line-height:1.7;color:#8d6977;max-width:600px;margin:0 auto 35px}
+.memories,.music{background:#fff}.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.polaroid{background:white;padding:10px 10px 16px;box-shadow:0 8px 25px #6d334015;transform:rotate(var(--r));transition:.25s}.polaroid:hover{transform:rotate(0) translateY(-5px)}.polaroid img{width:100%;height:230px;object-fit:cover;display:block;background:linear-gradient(145deg,#f9dce6,#fff4f7)}.polaroid p{text-align:center;margin:12px 0 0;color:#a96a80;font-style:italic;font-size:14px}
+.letter-section{background:#fff0f4}.letter{max-width:680px;margin:30px auto 0;background:#fffdfd;padding:clamp(25px,6vw,55px);box-shadow:0 15px 45px #a94f7017;border:1px solid #f5dce5;position:relative;text-align:left}.letter:before{content:'♡';position:absolute;right:22px;top:12px;color:#e7b0c1;font-size:30px}.letter p{font-size:17px;line-height:1.9;margin:0 0 18px}.signature{font-style:italic;color:var(--deep);font-size:24px;margin-top:28px}
+.music-card{max-width:560px;margin:28px auto 0;padding:28px;border-radius:22px;background:linear-gradient(135deg,#fff2f6,#fff);border:1px solid #f3d9e2}.disc{width:90px;height:90px;margin:0 auto 18px;border-radius:50%;background:radial-gradient(circle,#fff 0 8%,#d889a3 9% 12%,#f4c7d5 13% 45%,#d889a3 46% 49%,#f7dce5 50%);box-shadow:0 8px 20px #a94f7025;animation:spin 8s linear infinite;animation-play-state:paused}@keyframes spin{to{transform:rotate(360deg)}}.disc.playing{animation-play-state:running}audio{width:100%;margin-top:18px;accent-color:var(--deep)}.music-note{font:12px Arial,sans-serif;color:#a77b8b;line-height:1.6}
+.surprise{background:linear-gradient(145deg,#f8dce6,#fff8fa);text-align:center}.gift{font-size:80px;display:block;margin:20px auto;filter:drop-shadow(0 8px 10px #a94f7030);animation:bob 2s infinite}@keyframes bob{50%{transform:translateY(-9px) rotate(4deg)}}.hidden-message{display:none;max-width:620px;margin:25px auto 0;padding:25px;background:#fff;border-radius:18px;line-height:1.8;box-shadow:0 12px 30px #a94f7018}.hidden-message.show{display:block;animation:rise .7s both}@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.footer{padding:35px 20px;text-align:center;background:#fff;color:#a77b8b;font-size:14px}.footer strong{color:var(--deep)}.reveal{opacity:0;transform:translateY(18px);transition:opacity .8s,transform .8s}.reveal.visible{opacity:1;transform:none}.confetti{position:fixed;z-index:20;top:-20px;pointer-events:none;animation:fall 3.5s linear forwards}@keyframes fall{to{transform:translateY(110vh) rotate(720deg);opacity:0}}
+@media(max-width:650px){.nav{gap:13px}.nav a{font-size:9px;letter-spacing:.05em}.gallery{grid-template-columns:1fr 1fr;gap:10px}.polaroid img{height:175px}.polaroid:last-child{grid-column:span 2}.hero h1{font-size:68px}.letter p{font-size:16px}}
+</style>
+</head>
+<body>
+<nav class="nav"><a href="#home">Home</a><a href="#memories">Memories</a><a href="#letter">My letter</a><a href="#music">Music</a><a href="#surprise">Surprise</a></nav>
+
+<header class="hero" id="home">
+  <span class="heart h1">♡</span><span class="heart h2">✧</span><span class="heart h3">♡</span><span class="heart h4">✧</span>
+  <div class="reveal visible">
+    <div class="eyebrow">A little page made with lots of love</div>
+    <h1>Happy<br><span class="script">Birthday,</span><br>Dania ♡</h1>
+    <p>Even when we're miles apart, you're still my favourite part of every day.</p>
+    <a class="pill" href="#letter">A little message for you</a>
+    <div class="tiny">01 · 01 · 2027 &nbsp; | &nbsp; MADE JUST FOR YOU</div>
+  </div>
+</header>
+
+<section class="memories" id="memories"><div class="wrap center reveal">
+  <div class="eyebrow">Little moments, big love</div><h2 class="section-title">Our memories ♡</h2>
+  <p class="sub">A few little moments that mean the world to me. Replace the sample image paths and captions with your own memories.</p>
+  <div class="gallery">
+    <!-- Replace photo-1.jpg, photo-2.jpg and photo-3.jpg with your own image filenames. -->
+    <div class="polaroid" style="--r:-2deg"><img src="assets/photo-1.jpg" alt="Our memory 1"><p>Our favourite moment ♡</p></div>
+    <div class="polaroid" style="--r:2deg"><img src="assets/photo-2.jpg" alt="Our memory 2"><p>Your beautiful smile</p></div>
+    <div class="polaroid" style="--r:-1deg"><img src="assets/photo-3.jpg" alt="Our memory 3"><p>A day to remember</p></div>
+  </div>
+</div></section>
+
+<section class="letter-section" id="letter"><div class="wrap center reveal">
+  <div class="eyebrow">From my heart to yours</div><h2 class="section-title">A letter for you</h2>
+  <div class="letter">
+    <!-- EDIT YOUR LOVE LETTER BELOW -->
+    <p>My dearest Dania,</p>
+    <p>Happy birthday, beautiful. I wish I could be right beside you today, hold your hand, look into your eyes and celebrate you properly. I may not be there physically, but please know that my heart is always with you.</p>
+    <p>Thank you for being you — for your smile, your patience, your love, and all the little things that make you so special to me. I hope this new chapter brings you happiness, good health, beautiful opportunities and everything your heart has been wishing for.</p>
+    <p>Until the day distance is no longer between us, I'll keep choosing you, loving you, and looking forward to all the memories we have yet to make. No matter how many miles separate us, you will always have a special place in my heart.</p>
+    <p>Enjoy your day, my love. You deserve the world and so much more.</p>
+    <div class="signature">With all my love, always ♡</div>
+  </div>
+</div></section>
+
+<section class="music" id="music"><div class="wrap reveal center">
+  <div class="eyebrow">Press play and think of us</div><h2 class="section-title">Our little soundtrack</h2>
+  <p class="sub">Put your chosen MP3 file in the assets folder and name it <strong>our-song.mp3</strong>.</p>
+  <div class="music-card"><div class="disc" id="disc"></div><div style="font-size:21px;color:#a94f70">A song for Dania ♡</div>
+    <p class="music-note">Replace the audio file with a song that reminds you of each other.</p>
+    <audio id="player" controls preload="metadata"><source src="assets/our-song.mp3" type="audio/mpeg">Your browser does not support audio.</audio>
+  </div>
+</div></section>
+
+<section class="surprise" id="surprise"><div class="wrap reveal">
+  <div class="eyebrow">One more thing, my love</div><h2 class="section-title">I have a little surprise...</h2>
+  <p class="sub">There's something I want you to remember, today and every day.</p>
+  <span class="gift">🎁</span><button class="pill" id="openGift">Open your surprise ♡</button>
+  <div class="hidden-message" id="message">
+    <h2 class="script" style="font-weight:normal">You are my favourite person.</h2>
+    <p>My wish is simple: more birthdays to celebrate, more places to explore, more hugs to give, and more ordinary days made special because we're together. I can't wait for the next time I get to say happy birthday right beside you.</p>
+    <p><strong>Until then, here's the biggest virtual hug. I love you, Dania. ♡</strong></p>
+  </div>
+</div></section>
+<footer class="footer">Made with <strong>♡</strong>, especially for Dania.<br><span style="font-size:11px">01.01.2027 · No distance can change how much you mean to me.</span></footer>
+<script>
+const player=document.getElementById('player'),disc=document.getElementById('disc');
+player.addEventListener('play',()=>disc.classList.add('playing'));player.addEventListener('pause',()=>disc.classList.remove('playing'));
+document.getElementById('openGift').addEventListener('click',()=>{document.getElementById('message').classList.add('show');document.getElementById('openGift').textContent='A thousand hugs for you ♡';for(let i=0;i<35;i++){const el=document.createElement('span');el.className='confetti';el.textContent=['♡','✧','♥','✿'][Math.floor(Math.random()*4)];el.style.left=Math.random()*100+'vw';el.style.animationDelay=Math.random()*.8+'s';el.style.fontSize=(12+Math.random()*18)+'px';el.style.color=['#c76d8d','#e9a8bb','#bd7890'][i%3];document.body.appendChild(el);setTimeout(()=>el.remove(),4500)}});
+const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}}),{threshold:.12});document.querySelectorAll('.reveal:not(.visible)').forEach(el=>observer.observe(el));
+</script>
+</body></html>
